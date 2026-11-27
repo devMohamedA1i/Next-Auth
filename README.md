@@ -1,6 +1,17 @@
-### Next Auth with Credentials, GitHub and Google
+# Next.js Authentication Starter
 
-Please check the comment at the top of api/auth files to make sure the structure of the files are correct as [...nextauth] is not allowed to be uploaded here correctly for security reasons 
+A Next.js authentication implementation showcasing session management and protected routes.
 
-![Next-Auth](next-auth.png)
+## Tech Stack
 
+- JavaScript
+
+## Structure
+
+```text
+├── app/
+```
+
+## Preview
+
+![Next.js Authentication Starter Preview](next-auth.png)
